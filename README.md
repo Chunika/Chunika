@@ -4,7 +4,8 @@ I'm an electrical engineering student building practical software with Python an
 
 ## Portfolio Projects
 
-New projects are in development. This section will showcase finished applications, documentation, tests, and demos.
+### [EnergyLab](https://github.com/Chunika/EnergyLab)
+Household energy planning and electricity tariff comparison. Python HTTP API, SQLite storage, responsive HTML/CSS/JavaScript dashboard, CSV reports, and automated tests. Built with AI assistance; learning notes and setup instructions are included.
 
 ## Previous Education
 
