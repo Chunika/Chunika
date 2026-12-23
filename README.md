@@ -7,6 +7,8 @@ I'm an electrical engineering student building practical software with Python an
 ### [EnergyLab](https://github.com/Chunika/EnergyLab)
 Household energy planning and electricity tariff comparison. Python HTTP API, SQLite storage, responsive HTML/CSS/JavaScript dashboard, CSV reports, and automated tests. Built with AI assistance; learning notes and setup instructions are included.
 
+[Try the live browser demo](https://chunika.github.io/EnergyLab/) · [Source code and documentation](https://github.com/Chunika/EnergyLab)
+
 ## Previous Education
 
 <details>
