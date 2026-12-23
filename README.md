@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Yevhenii 👋
 
-<!--
-**Chunika/Chunika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an electrical engineering student building practical software with Python and web technologies.
 
-Here are some ideas to get you started:
+## Portfolio Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+New projects are in development. This section will showcase finished applications, documentation, tests, and demos.
+
+## Previous Education
+
+<details>
+<summary>View previous educational repositories (6)</summary>
+
+- [my_project](https://github.com/Chunika/my_project)
+- [Eugene_repository](https://github.com/Chunika/Eugene_repository)
+- [JavaStart_Evgen](https://github.com/Chunika/JavaStart_Evgen)
+- [Human-Resources-Department_Homework](https://github.com/Chunika/Human-Resources-Department_Homework)
+- [JavaStart](https://github.com/Chunika/JavaStart)
+- [CarManager](https://github.com/Chunika/CarManager)
+
+</details>
