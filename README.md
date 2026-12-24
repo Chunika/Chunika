@@ -9,6 +9,11 @@ Household energy planning and electricity tariff comparison. Python HTTP API, SQ
 
 [Try the live browser demo](https://chunika.github.io/EnergyLab/) · [Source code and documentation](https://github.com/Chunika/EnergyLab)
 
+### [PortfolioLab](https://github.com/Chunika/PortfolioLab)
+Paper portfolio accounting in a local-first responsive dashboard. Tracks transactions, fractional positions, fees, realized and unrealized profit, and hypothetical risk scenarios. JavaScript ledger, JSON import/export, Node tests and Python Playwright tests. Built with AI assistance; learning notes included.
+
+[Try the live browser demo](https://chunika.github.io/PortfolioLab/) · [Source code and documentation](https://github.com/Chunika/PortfolioLab)
+
 ## Previous Education
 
 <details>
